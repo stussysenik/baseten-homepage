@@ -1,0 +1,3337 @@
+{
+ "title": "Inference Platform: Deploy AI models in production | Baseten",
+ "metaDescription": "Serve and scale open-source and custom AI models on the fastest, most reliable inference platform.",
+ "nav": {
+  "tag": "nav",
+  "cls": "flex items-center justify-between col-span-12 h-[38px]",
+  "children": [
+   {
+    "tag": "div",
+    "cls": "flex items-center gap-6",
+    "children": [
+     {
+      "tag": "a",
+      "cls": "max-h-[34px] text-b-fills-800 hover:text-b-bgreen-600 transition-colors duration-100",
+      "href": "/",
+      "children": [
+       {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]"
+       }
+      ]
+     },
+     {
+      "tag": "div",
+      "cls": "relative group",
+      "children": [
+       {
+        "tag": "ul",
+        "cls": "items-center hidden xl:flex gap-0.5"
+       },
+       {
+        "tag": "div"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "div",
+    "cls": "flex items-center gap-2",
+    "children": [
+     {
+      "tag": "ul",
+      "cls": "items-center hidden xl:flex gap-0.5",
+      "children": [
+       {
+        "tag": "li",
+        "cls": "relative"
+       },
+       {
+        "tag": "li",
+        "cls": "relative"
+       }
+      ]
+     },
+     {
+      "tag": "div",
+      "cls": "items-center hidden gap-6 xl:flex",
+      "children": [
+       {
+        "tag": "div",
+        "cls": "flex items-center gap-4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "div",
+    "cls": "flex items-center gap-2 xl:hidden",
+    "children": [
+     {
+      "tag": "div",
+      "cls": "xl:hidden flex",
+      "children": [
+       {
+        "tag": "button",
+        "cls": "px-3 outline-b-grey-100 outline-1 relative size-6 gap-1 transition-all duration-200"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "tag": "section",
+   "cls": "relative w-full overflow-hidden h-auto md:h-[500px]",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "relative z-10 h-full grid-layout place-content-center max-md:py-12",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none !px-4 z-30 max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative w-full h-full",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ left-0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none !px-4 z-10 md:hidden"
+      },
+      {
+       "tag": "div",
+       "cls": "relative z-20 flex flex-col gap-4 md:gap-8 lg:col-span-6 col-span-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute color-block rv-block-3"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute color-block rv-block-3"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute color-block rv-block-3"
+        },
+        {
+         "tag": "div",
+         "cls": "relative py-2 md:py-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none max-lg:hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative w-full h-full",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+              },
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ bottom-0"
+              },
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ right-0"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none lg:hidden"
+          },
+          {
+           "tag": "h1",
+           "cls": "font-neue text-r-h0-mobile relative flex flex-col gap-0 !mt-[-8px] max-sm:text-r-h0-mobile-semi",
+           "text": "Inference is everything"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative row-start-2",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none max-lg:hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative w-full h-full",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+              },
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ bottom-0"
+              },
+              {
+               "tag": "div",
+               "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ right-0"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none lg:hidden"
+          },
+          {
+           "tag": "p",
+           "cls": "!text-pretty font-neue [&>strong]:bg-[linear-gradient(to_right,theme(colors.b-bgreen.500),theme(colors.b-bgreen.500))] [&>strong]:bg-no-repeat [&>strong]:animate-highlight-grow md:text-r-h4-reg relative pointer-events-auto",
+           "text": "The fastest model runtimes, cross-cloud high availability, and seamless developer workflows. Powered by the Baseten Infe"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute color-block rv-block-1"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute color-block rv-block-1"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "flex flex-col row-start-3 gap-2 lg:gap-4",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "flex lg:flex-row flex-col lg:gap-4 gap-2 p-px md:py-0.5 relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none max-lg:hidden",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative w-full h-full"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute color-block rv-block-2"
+            },
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none lg:hidden"
+            },
+            {
+             "tag": "a",
+             "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+             "href": "https://login.baseten.co/sign-up",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3"
+              }
+             ]
+            },
+            {
+             "tag": "a",
+             "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+             "href": "/talk-to-us/",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative lg:col-span-6 col-span-full z-[15] max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative md:absolute max-w-none md:w-[110%] md:h-[110%] md:left-[50%] scale-[0.85] md:top-[18%]",
+         "children": [
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "[&_*]:will-change-transform h-full w-full"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "flex flex-col justify-center overflow-clip relative",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 relative flex justify-center",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none px-4",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative w-full h-full",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ left-0"
+          },
+          {
+           "tag": "div",
+           "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ right-0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "pb-16",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "relative",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative w-full",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none z-20",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative w-full h-full"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "container w-full max-w-[1296px] px-4",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "bg-b-fills-100 h-[80px] lg:h-[165px] relative -mt-[1px]",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "h-full",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ top-0"
+            },
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ bottom-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "relative pt-12 overflow-hidden lg:pt-16 bg-b-fills-100",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 relative",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none !px-4 z-40"
+      },
+      {
+       "tag": "div",
+       "cls": "relative pb-16",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-20",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative w-full h-full",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "lines_grid-line__N9SvZ lines_grid-line--horizontal__gbuKt lines_grid-line--revealed__OAiDQ bottom-0"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "px-3 w-full grid gap-4 md:gap-6 mx-auto text-center justify-items-center",
+         "children": [
+          {
+           "tag": "span",
+           "cls": "inline-flex px-2 pt-1 pb-1 font-mono text-base font-normal leading-none",
+           "text": "Products"
+          },
+          {
+           "tag": "div",
+           "cls": "flex items-center w-full z-50 relative md:flex-row flex-col gap-4",
+           "children": [
+            {
+             "tag": "h2",
+             "cls": "font-neue text-r-h1-mobile-semi md:text-r-h1-semi max-w-[856px] !text-balance",
+             "text": "The platform for high-performance inference",
+             "children": [
+              {
+               "tag": "br"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative grid items-center grid-cols-1 p-6 overflow-hidden md:p-10 md:grid-cols-2",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-20"
+          },
+          {
+           "tag": "div",
+           "cls": "flex flex-col gap-[14px]",
+           "children": [
+            {
+             "tag": "h2",
+             "cls": "!text-pretty font-neue text-r-h2-mobile-semi font-semibold md:text-r-h2-semi z-10",
+             "text": "Dedicated inference",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "inline-block z-10 relative after:content-[''] after:block after:z-[-1] after:w-[calc(100%+1.5rem)] md:after:w-[calc(100%+2.5rem)]",
+               "text": "for high-scale workloads"
+              }
+             ]
+            },
+            {
+             "tag": "p",
+             "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue text-r-pm-mobile-reg md:text-r-pm-reg text-b-fills-800 !text-balance max-w-[400px]",
+             "text": "Serve open-source, custom, and fine-tuned AI models on infra purpose-built for high-performance inference at massive sca"
+            },
+            {
+             "tag": "div",
+             "cls": "flex gap-4",
+             "children": [
+              {
+               "tag": "a",
+               "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+               "href": "https://login.baseten.co/?_gl=1*18bmhmf*_gcl_au*MTAxODIzMDA4NC4xNzQ3NzAxODAw"
+              },
+              {
+               "tag": "a",
+               "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+               "href": "/products/dedicated-deployments/"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative w-full flex-grow hidden md:flex items-center justify-center h-fit",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "[&_*]:will-change-transform flex items-center justify-center w-full h-full md:scale-[1.2]"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative grid items-start grid-cols-1 md:grid-cols-3 bg-b-fills-100",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative h-full flex flex-col justify-between",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none z-40"
+            },
+            {
+             "tag": "div",
+             "cls": "flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-1",
+             "children": [
+              {
+               "tag": "p",
+               "cls": "!text-pretty font-neue text-r-h4-mobile-reg font-semibold md:text-r-h4-semi md:!leading-tight",
+               "text": "Pre-optimized Model APIs"
+              },
+              {
+               "tag": "p",
+               "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue !text-r-ps-reg text-b-fills-800 group-hover:text-b-fills-800 flex-1",
+               "text": "Test new workloads, prototype products, or evaluate the latest AI models optimized to be the fastest in production — ins"
+              },
+              {
+               "tag": "a",
+               "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+               "href": "/products/model-apis/"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "flex flex-col gap-7",
+             "children": [
+              {
+               "tag": "ul",
+               "cls": "relative flex flex-col w-full"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none z-40"
+            },
+            {
+             "tag": "div",
+             "cls": "flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-1",
+             "children": [
+              {
+               "tag": "p",
+               "cls": "!text-pretty font-neue text-r-h4-mobile-reg font-semibold md:text-r-h4-semi md:!leading-tight",
+               "text": "Run Training on Baseten"
+              },
+              {
+               "tag": "p",
+               "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue !text-r-ps-reg text-b-fills-800 group-hover:text-b-fills-800 flex-1",
+               "text": "Train your models with frontier RL using the Loops SDK and easily deploy them to production inference on the same stack."
+              },
+              {
+               "tag": "a",
+               "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+               "href": "/products/training/"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "relative w-full flex-grow flex items-center justify-center h-fit max-md:aspect-[10/7]",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "w-full h-full"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-1",
+             "children": [
+              {
+               "tag": "p",
+               "cls": "!text-pretty font-neue text-r-h4-mobile-reg font-semibold md:text-r-h4-semi md:!leading-tight",
+               "text": "Baseten for Model Labs"
+              },
+              {
+               "tag": "p",
+               "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue !text-r-ps-reg text-b-fills-800 group-hover:text-b-fills-800 flex-1",
+               "text": "Distribute and monetize your model on Baseten infrastructure"
+              },
+              {
+               "tag": "a",
+               "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+               "href": "/products/baseten-for-model-labs/"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "relative w-full flex-grow flex items-center justify-center h-fit max-md:aspect-[10/7]",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "w-full h-full"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "relative overflow-hidden",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "relative py-8 grid-layout md:pt-16 md:pb-14",
+     "children": [
+      {
+       "tag": "h1",
+       "cls": "!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-semi flex flex-col text-center col-span-full",
+       "text": "The fastest inference takes more than GPUs."
+      },
+      {
+       "tag": "p",
+       "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue text-r-pl-mobile-reg md:text-r-pl-reg col-span-full lg:col-span-8 lg:col-start-3",
+       "text": "Baseten delivers the infrastructure, tooling, and expertise needed to bring the most performant AI products to market—fa"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none !px-4"
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "relative grid-layout",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "col-span-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative grid gap-6 my-6 md:grid-cols-2 overflow-x-clip",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative group p-px h-full platform-features-card",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative flex flex-col h-full transition-colors opacity-100 bg-b-fills-100 hover:bg-b-fills-200"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative group p-px h-full platform-features-card",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative flex flex-col h-full transition-colors opacity-100 bg-b-fills-100 hover:bg-b-fills-200"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative group p-px h-full platform-features-card",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative flex flex-col h-full transition-colors opacity-100 bg-b-fills-100 hover:bg-b-fills-200"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative group p-px h-full platform-features-card",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "relative flex flex-col h-full transition-colors opacity-100 bg-b-fills-100 hover:bg-b-fills-200"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 w-[calc(50%-12px)] pointer-events-none hidden md:block",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute left-[calc(50%+12px)] inset-0 w-[calc(50%-12px)] pointer-events-none hidden md:block",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "relative pb-12 overflow-hidden",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 relative",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none px-4",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative w-full h-full",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line-static--revealed__7eK40 left-0"
+          },
+          {
+           "tag": "div",
+           "cls": "lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line-static--revealed__7eK40 right-0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative flex flex-col gap-4 px-6 py-12 col-span-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute h-[var(--row-height)]"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute h-[var(--row-height)]"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute h-[var(--row-height)]"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute h-[var(--row-height)]"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute h-[var(--row-height)]"
+        },
+        {
+         "tag": "div",
+         "cls": "flex flex-col lg:flex-row lg:justify-between lg:items-start",
+         "children": [
+          {
+           "tag": "h2",
+           "cls": "font-neue text-r-h1-mobile-semi md:text-r-h1-semi max-w-3xl max-sm:text-3xl !text-balance",
+           "text": "Scale fast — in our cloud or yours."
+          },
+          {
+           "tag": "a",
+           "cls": "font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1) bg-b-fills-800",
+           "href": "/platform/cloud-native-infrastructure/",
+           "children": [
+            {
+             "tag": "span",
+             "cls": "justify-center items-center relative overflow-hidden flex gap-2 px-2 py-1",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "absolute inset-0 bg-b-bgreen-500 block"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10",
+               "text": "Learn more"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "p",
+         "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue text-r-pm-mobile-reg md:text-r-pm-reg lg:w-1/2 text-b-fills-800 pre-line",
+         "text": "Rapidly scale workloads across any cloud provider with global capacity. We offer single-tenant and self-hosted deploymen"
+        },
+        {
+         "tag": "a",
+         "cls": "font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1) bg-b-fills-800",
+         "href": "/platform/cloud-native-infrastructure/",
+         "children": [
+          {
+           "tag": "span",
+           "cls": "justify-center items-center relative overflow-hidden flex gap-2 px-2 py-1",
+           "children": [
+            {
+             "tag": "span",
+             "cls": "absolute inset-0 bg-b-bgreen-500 block"
+            },
+            {
+             "tag": "span",
+             "cls": "relative z-10",
+             "text": "Learn more"
+            },
+            {
+             "tag": "span",
+             "cls": "relative z-10",
+             "children": [
+              {
+               "tag": "svg",
+               "cls": "[object SVGAnimatedString]"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "flex flex-col gap-6",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "flex flex-col gap-6",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative grid-layout min-h-[140px] lg:h-[464px] px-4",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "relative h-full max-w-full overflow-hidden col-span-full max-lg:h-fit min-h-[140px] flex",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "max-lg:hidden"
+              },
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 z-0"
+              },
+              {
+               "tag": "div",
+               "cls": "lg:absolute top-0 left-0 z-50 w-full lg:h-full h-fit max-[400px]:scale-[1.90]"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none px-4"
+            },
+            {
+             "tag": "div",
+             "cls": "absolute h-[var(--row-height)]"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "container w-full max-w-[1296px] px-4",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "relative flex flex-col lg:flex-row gap-x-6",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute h-[var(--row-height)]"
+            },
+            {
+             "tag": "div",
+             "cls": "absolute h-[var(--row-height)]"
+            },
+            {
+             "tag": "div",
+             "cls": "flex relative transition-all duration-300 lg:w-[var(--max-width)] flex-1 bg-b-fills-200",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col group flex-1 p-6 hover:bg-b-neutral-100 transition-colors gap-2"
+              },
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none max-lg:hidden"
+              },
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none lg:hidden"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "flex relative transition-all duration-300 lg:w-[var(--max-width)] flex-1 bg-b-fills-100",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col group flex-1 p-6 hover:bg-b-neutral-100 transition-colors gap-2"
+              },
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none max-lg:hidden"
+              },
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none lg:hidden"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "absolute inset-0 pointer-events-none z-10"
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "bg-b-fills-100 h-[80px] lg:h-[165px] relative -mt-[1px] opacity-0",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "h-full",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full animated-block"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative grid gap-0",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full overflow-hidden",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "w-full h-full"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "overflow-hidden bg-b-fills-200",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 relative",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none px-4"
+      },
+      {
+       "tag": "div",
+       "cls": "z-20 flex flex-col items-center gap-[14px] py-10 text-center md:pb-14",
+       "children": [
+        {
+         "tag": "h2",
+         "cls": "!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-semi flex",
+         "text": "Engineered for the most demanding Gen AI apps",
+         "children": [
+          {
+           "tag": "br"
+          }
+         ]
+        },
+        {
+         "tag": "p",
+         "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue text-r-pl-mobile-reg md:text-r-pl-reg text-b-fills-800 lg:w-1/2",
+         "text": "Custom performance optimizations tailored for Gen AI applications are baked into the Baseten Inference Stack."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "relative col-span-full",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "container w-full max-w-[1296px] px-4",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6",
+         "children": [
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:block"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:block"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            },
+            {
+             "tag": "div",
+             "cls": "flex justify-center p-6 gap-4 h-full flex-col transition-all duration-75",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none"
+              },
+              {
+               "tag": "div",
+               "cls": "flex flex-col w-full h-full gap-4"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "absolute pointer-events-none z-10 inset-[unset] left-0 right-0 md:hidden"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "mt-6 col-span-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative flex flex-col gap-4 p-6 min-h-[162px]",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "flex justify-between gap-6",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "flex flex-col gap-4",
+             "children": [
+              {
+               "tag": "p",
+               "cls": "!text-pretty font-neue text-r-h4-mobile-reg font-semibold md:text-r-h4-semi",
+               "text": "Dedicated inference for custom models"
+              },
+              {
+               "tag": "p",
+               "cls": "[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue !text-r-ps-reg text-b-fills-800 lg:w-2/3",
+               "text": "Deploy any custom or proprietary model and get out-of-the-box model performance optimizations and massive horizontal sca"
+              }
+             ]
+            },
+            {
+             "tag": "a",
+             "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+             "href": "https://docs.baseten.co/development/model/build-your-first-model",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "justify-center items-center relative overflow-hidden flex gap-2 px-2 py-1"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "relative overflow-hidden",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "absolute inset-0 pointer-events-none"
+    },
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "absolute h-[var(--row-height)]"
+      },
+      {
+       "tag": "div",
+       "cls": "relative z-20 flex flex-col items-start justify-center gap-4 md:gap-6",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 top-0.5 left-0.5 right-0.5 bottom-0.5 bg-b-fills-100 hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none py-6 md:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none py-6 max-md:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "h2",
+         "cls": "!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-semi z-10 flex flex-col max-sm:text-3xl",
+         "text": "What our customers are saying"
+        },
+        {
+         "tag": "a",
+         "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+         "href": "/customers/",
+         "children": [
+          {
+           "tag": "span",
+           "cls": "justify-center items-center relative overflow-hidden flex gap-2 px-2 py-1",
+           "children": [
+            {
+             "tag": "span",
+             "cls": "absolute inset-0 bg-b-fills-200 block"
+            },
+            {
+             "tag": "span",
+             "cls": "relative z-10",
+             "text": "See all"
+            },
+            {
+             "tag": "span",
+             "cls": "relative z-10",
+             "children": [
+              {
+               "tag": "svg",
+               "cls": "[object SVGAnimatedString]"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative w-full min-h-full max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "a",
+         "cls": "relative h-full md:[&_blockquote]:h-full min-w-full [&_blockquote]:min-w-full",
+         "href": "/resources/customers/zed-industries-serves-2x-faster-code-completions-with-baseten/",
+         "children": [
+          {
+           "tag": "blockquote",
+           "cls": "h-full transition-all duration-75 flex flex-col gap-6 md:gap-4 text-b-fills-800",
+           "children": [
+            {
+             "tag": "div",
+             "children": [
+              {
+               "tag": "img",
+               "cls": "object-contain h-8 max-h-8 w-auto max-w-52",
+               "src": "/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1774367521-zed-logo-wordmark-pure-black-000-2-1.png&w=640&q=75",
+               "alt": "Nathan Sobo logo"
+              }
+             ]
+            },
+            {
+             "tag": "span",
+             "cls": "text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text-[18px] [&_*]:leading-[1.3] before:content-['“'] after:content-['”'] flex-1",
+             "text": "I want the best possible experience for our users, but also for our company. Baseten has hands down provided both. We re"
+            },
+            {
+             "tag": "footer",
+             "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col gap-3 items-start"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative w-full min-h-full max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "a",
+         "cls": "relative h-full md:[&_blockquote]:h-full min-w-full [&_blockquote]:min-w-full",
+         "href": "/resources/customers/wispr-flow/",
+         "children": [
+          {
+           "tag": "blockquote",
+           "cls": "h-full transition-all duration-75 flex flex-col gap-6 md:gap-4 text-b-fills-800",
+           "children": [
+            {
+             "tag": "div",
+             "children": [
+              {
+               "tag": "img",
+               "cls": "object-contain h-8 max-h-8 w-auto max-w-52",
+               "src": "/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1724272610-wispr.png&w=640&q=75",
+               "alt": "Sahaj Garg logo"
+              }
+             ]
+            },
+            {
+             "tag": "span",
+             "cls": "text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text-[18px] [&_*]:leading-[1.3] before:content-['“'] after:content-['”'] flex-1",
+             "text": "With Baseten, we gained a lot of control over our entire inference pipeline and worked with Baseten's team to optimize e"
+            },
+            {
+             "tag": "footer",
+             "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col gap-3 items-start"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative hidden lg:block",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "span",
+         "cls": "relative hidden w-full lg:block"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative w-full min-h-full max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full md:[&_blockquote]:h-full min-w-full [&_blockquote]:min-w-full",
+         "children": [
+          {
+           "tag": "blockquote",
+           "cls": "h-full transition-all duration-75 flex flex-col gap-6 md:gap-4 text-b-fills-800",
+           "children": [
+            {
+             "tag": "div",
+             "children": [
+              {
+               "tag": "img",
+               "cls": "object-contain h-8 max-h-8 w-auto max-w-52",
+               "src": "/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1758761391-openevidence.png&w=640&q=75",
+               "alt": "Jagath Jai Kumar logo"
+              }
+             ]
+            },
+            {
+             "tag": "span",
+             "cls": "text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text-[18px] [&_*]:leading-[1.3] before:content-['“'] after:content-['”'] flex-1",
+             "text": "With Baseten Embeddings Inference, we immediately saw 3x speed improvements. Doctors rely on speed when treating patient"
+            },
+            {
+             "tag": "footer",
+             "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col gap-3 items-start"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative hidden lg:block",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "span",
+         "cls": "relative hidden w-full lg:block"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative w-full min-h-full max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "div",
+         "cls": "relative h-full md:[&_blockquote]:h-full min-w-full [&_blockquote]:min-w-full",
+         "children": [
+          {
+           "tag": "blockquote",
+           "cls": "h-full transition-all duration-75 flex flex-col gap-6 md:gap-4 text-b-fills-800",
+           "children": [
+            {
+             "tag": "div",
+             "children": [
+              {
+               "tag": "img",
+               "cls": "object-contain h-8 max-h-8 w-auto max-w-52",
+               "src": "/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1762205905-logo-v3-clickup-light-2.png&w=640&q=75",
+               "alt": "Mahendan Karunakaran logo"
+              }
+             ]
+            },
+            {
+             "tag": "span",
+             "cls": "text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text-[18px] [&_*]:leading-[1.3] before:content-['“'] after:content-['”'] flex-1",
+             "text": "With the launch of Brain MAX we've discovered how addictive speech-to-text is - we use it every day and want it everywhe"
+            },
+            {
+             "tag": "footer",
+             "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col gap-3 items-start"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative w-full min-h-full max-md:hidden",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 w-full md:block lg:hidden"
+        },
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none z-10 hidden lg:block"
+        },
+        {
+         "tag": "a",
+         "cls": "relative h-full md:[&_blockquote]:h-full min-w-full [&_blockquote]:min-w-full",
+         "href": "/resources/customers/writer/",
+         "children": [
+          {
+           "tag": "blockquote",
+           "cls": "h-full transition-all duration-75 flex flex-col gap-6 md:gap-4 text-b-fills-800",
+           "children": [
+            {
+             "tag": "div",
+             "children": [
+              {
+               "tag": "img",
+               "cls": "object-contain h-8 max-h-8 w-auto max-w-52",
+               "src": "/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1758761686-logo-writer.png&w=640&q=75",
+               "alt": "Waseem Alshikh logo"
+              }
+             ]
+            },
+            {
+             "tag": "span",
+             "cls": "text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text-[18px] [&_*]:leading-[1.3] before:content-['“'] after:content-['”'] flex-1",
+             "text": "Inference for custom-built LLMs could be a major headache. Thanks to Baseten, we're getting cost-effective high-performa"
+            },
+            {
+             "tag": "footer",
+             "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "flex flex-col gap-3 items-start"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "relative overflow-x-clip z-10 bg-b-fills-100 md:hidden",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "container w-full max-w-[1296px] px-4",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative grid grid-cols-12",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)]"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)]"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)]"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)]"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)]"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)] hidden md:block"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute h-[var(--row-height)] hidden md:block"
+          },
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-30"
+          },
+          {
+           "tag": "div",
+           "cls": "relative col-span-full lg:col-span-10 lg:col-start-2 overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "absolute inset-0 pointer-events-none"
+            },
+            {
+             "tag": "div",
+             "cls": "relative col-span-12 md:col-span-10 md:col-start-2 overflow-hidden",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "absolute inset-0 pointer-events-none max-md:hidden"
+              },
+              {
+               "tag": "div",
+               "cls": "flex items-center"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "cls": "relative",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "absolute inset-0 pointer-events-none"
+        },
+        {
+         "tag": "div",
+         "cls": "container w-full max-w-[1296px] px-4 relative",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none px-4"
+          },
+          {
+           "tag": "div",
+           "cls": "w-full relative flex flex-row items-center justify-between p-[1px]",
+           "children": [
+            {
+             "tag": "button",
+             "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3"
+              }
+             ]
+            },
+            {
+             "tag": "div",
+             "cls": "relative flex items-center justify-center gap-2 px-2",
+             "children": [
+              {
+               "tag": "button",
+               "cls": "size-2.5 rounded-full transition-all bg-b-bgreen-500 ring-1 ring-b-bgreen-500 ring-offset-[2px]"
+              },
+              {
+               "tag": "button",
+               "cls": "size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-b-grey-300 duration-75 active:scale-90"
+              },
+              {
+               "tag": "button",
+               "cls": "size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-b-grey-300 duration-75 active:scale-90"
+              },
+              {
+               "tag": "button",
+               "cls": "size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-b-grey-300 duration-75 active:scale-90"
+              },
+              {
+               "tag": "button",
+               "cls": "size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-b-grey-300 duration-75 active:scale-90"
+              }
+             ]
+            },
+            {
+             "tag": "button",
+             "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+             "children": [
+              {
+               "tag": "div",
+               "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "section",
+   "cls": "relative overflow-hidden pt-[1px]",
+   "children": [
+    {
+     "tag": "section",
+     "cls": "bg-b-fills-100 relative -mt-[1px] opacity-0 h-[96px] md:h-[96px] lg:h-[96px] z-10",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "h-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "cls": "container w-full max-w-[1296px] px-4 relative py-8 md:pb-[70px] md:pt-8",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "absolute inset-0 pointer-events-none px-4"
+      },
+      {
+       "tag": "div",
+       "cls": "relative gap-4 lg:gap-8 flex flex-col w-full items-center px-8",
+       "children": [
+        {
+         "tag": "h2",
+         "cls": "!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-semi text-center",
+         "text": "Explore Baseten today"
+        },
+        {
+         "tag": "div",
+         "cls": "flex flex-col flex-wrap w-full md:w-auto max-w-full items-center justify-center",
+         "children": [
+          {
+           "tag": "a",
+           "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+           "href": "https://login.baseten.co/sign-up",
+           "children": [
+            {
+             "tag": "span",
+             "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "absolute inset-0 bg-b-bgreen-500 block"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10",
+               "text": "Start deploying"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "tag": "a",
+           "cls": "block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1)",
+           "href": "/talk-to-us/",
+           "children": [
+            {
+             "tag": "span",
+             "cls": "justify-center items-center relative overflow-hidden flex gap-3 px-4 py-3",
+             "children": [
+              {
+               "tag": "span",
+               "cls": "absolute inset-0 bg-b-fills-200 block"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10",
+               "text": "Talk to an engineer"
+              },
+              {
+               "tag": "span",
+               "cls": "relative z-10"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "section",
+     "cls": "bg-b-fills-100 relative -mt-[1px] opacity-0 h-[96px] md:h-[96px] lg:h-[96px] z-10",
+     "children": [
+      {
+       "tag": "div",
+       "cls": "h-full",
+       "children": [
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "cls": "relative grid gap-0",
+         "children": [
+          {
+           "tag": "div",
+           "cls": "absolute inset-0 pointer-events-none z-10"
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          },
+          {
+           "tag": "div",
+           "cls": "relative h-full overflow-hidden",
+           "children": [
+            {
+             "tag": "div",
+             "cls": "w-full h-full animated-block"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "tag": "footer",
+  "cls": "flex flex-col lg:items-end lg:justify-between lg:flex-row",
+  "children": [
+   {
+    "tag": "div",
+    "cls": "flex flex-col gap-3 items-start",
+    "children": [
+     {
+      "tag": "div",
+      "cls": "flex items-center gap-3",
+      "children": [
+       {
+        "tag": "div",
+        "cls": "w-8 h-8 rounded-full overflow-hidden shrink-0",
+        "children": [
+         {
+          "tag": "img",
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNTAiIGhlaWdodD0iMTUwIj48L3N2Zz4=",
+          "alt": ""
+         },
+         {
+          "tag": "img",
+          "src": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHBwgHBgoICAgLExMQDhgPFQ8UFxMRFg0VFxodGBYfIiEeHysjGh0oHRUiJTUlKC0vMjIyGSI4PTcwPCsxMi8BCgsLDg0OHA8OHC8cFikvLzUvLy8vLzU1Ly8vLzUvLy8vNS8vLy8vNS8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vL//AABEIABgAGAMBIgACEQEDEQH/xAAZAAEBAAMBAAAAAAAAAAAAAAAABgQFBwP/xAAgEAABBAIDAAMAAAAAAAAAAAABAAMEBQIRBjFBEiEi/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwQBAP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhIhEQP/2gAMAwEAAhEDEQA/APKTYSmoxGio20t5OLv6Hq6XNrx8NEBQ/J61psAjXaPqQsVhi45uzoIOkW+47XYOQASQi26DcNKWzedy+gofk0WU8cdH1EUk5Mp8zOq40yNWYkZHpERBZnNH/9k=",
+          "alt": ""
+         },
+         {
+          "tag": "noscript",
+          "text": "<picture><source srcSet=\"https://www.datocms-assets.com/104802/1753467615-nathan_headshot_"
+         }
+        ]
+       },
+       {
+        "tag": "span",
+        "cls": "text-r-label-m font-mono uppercase text-b-fills-800",
+        "children": [
+         {
+          "tag": "span",
+          "text": "Nathan Sobo"
+         },
+         {
+          "tag": "br"
+         },
+         {
+          "tag": "span",
+          "text": "Co-Founder, Zed Industries"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

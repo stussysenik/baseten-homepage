@@ -1,0 +1,382 @@
+════════ SECTION 0 ════════
+section.relative w-full overflow-hidden h-auto md:h-[500px]
+  div.relative z-10 h-full grid-layout place-content-center max-md
+    div.absolute inset-0 pointer-events-none !px-4 z-30 max-md:hidde
+      div.relative w-full h-full
+    div.relative z-20 flex flex-col gap-4 md:gap-8 lg:col-span-6 col
+      div.relative py-2 md:py-0
+        div.absolute inset-0 pointer-events-none max-lg:hidden
+          div.relative w-full h-full
+        h1.font-neue text-r-h0-mobile relative flex flex-col gap-0 !mt- "Inference is everything"
+      div.relative row-start-2
+        div.absolute inset-0 pointer-events-none max-lg:hidden
+          div.relative w-full h-full
+        p.!text-pretty font-neue [&>strong]:bg-[linear-gradient(to_rig "The fastest model runtimes, cross-cloud high availability, and seamless developer workflows. Powered by the Ba"
+      div.flex flex-col row-start-3 gap-2 lg:gap-4
+        div.flex lg:flex-row flex-col lg:gap-4 gap-2 p-px md:py-0.5 rela
+          div.absolute inset-0 pointer-events-none max-lg:hidden
+          a[href=https://login.baseten.co/sign-up].block font-mono uppercase duration-[236ms] transition-all ![
+            span.justify-center items-center relative overflow-hidden flex ga
+          a[href=/talk-to-us/].block font-mono uppercase duration-[236ms] transition-all ![
+            span.justify-center items-center relative overflow-hidden flex ga
+    div.relative lg:col-span-6 col-span-full z-[15] max-md:hidden
+      div.relative md:absolute max-w-none md:w-[110%] md:h-[110%] md:l
+        div
+          div.w-full h-full
+════════ SECTION 1 ════════
+section.flex flex-col justify-center overflow-clip relative
+  div.container w-full max-w-[1296px] px-4 relative flex justify-c
+    div.absolute inset-0 pointer-events-none px-4
+      div.relative w-full h-full
+  div.pb-16
+    div.relative
+      div.relative w-full
+        div.relative w-full overflow-hidden
+          div.absolute inset-0 pointer-events-none z-20
+          div.container w-full max-w-[1296px] px-4
+════════ SECTION 2 ════════
+section.bg-b-fills-100 h-[80px] lg:h-[165px] relative -mt-[1px]
+  div.h-full
+    div.relative grid gap-0
+      div.absolute inset-0 pointer-events-none z-10
+        div.relative w-full h-full
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.absolute inset-0 pointer-events-none z-10
+        div.relative w-full h-full
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.absolute inset-0 pointer-events-none z-10
+        div.relative w-full h-full
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.absolute inset-0 pointer-events-none z-10
+        div.relative w-full h-full
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.absolute inset-0 pointer-events-none z-10
+        div.relative w-full h-full
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+════════ SECTION 3 ════════
+section.relative pt-12 overflow-hidden lg:pt-16 bg-b-fills-100
+  div.container w-full max-w-[1296px] px-4 relative
+    div.relative pb-16
+      div.absolute inset-0 pointer-events-none z-20
+        div.relative w-full h-full
+      div.px-3 w-full grid gap-4 md:gap-6 mx-auto text-center justify-
+        span.inline-flex px-2 pt-1 pb-1 font-mono text-base font-normal l "Products"
+        div.flex items-center w-full z-50 relative md:flex-row flex-col 
+          h2.font-neue text-r-h1-mobile-semi md:text-r-h1-semi max-w-[856 "The platform for high-performance inference"
+            br
+    div
+      div.relative grid items-center grid-cols-1 p-6 overflow-hidden m
+        div.flex flex-col gap-[14px]
+          h2.!text-pretty font-neue text-r-h2-mobile-semi font-semibold m "Dedicated inference"
+            span.inline-block z-10 relative after:content-[''] after:block af "for high-scale workloads"
+          p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Serve open-source, custom, and fine-tuned AI models on infra purpose-built for high-performance inference at m"
+          div.flex gap-4
+            a[href=https://login.baseten.co/?_gl=1*18bmhmf*_gcl_au*MTAxODIzMDA4NC4xNzQ3NzAxODAw].block font-mono uppercase duration-[236ms] transition-all ![
+            a[href=/products/dedicated-deployments/].block font-mono uppercase duration-[236ms] transition-all ![
+        div.relative w-full flex-grow hidden md:flex items-center justif
+          div.w-full h-full
+      div.relative grid items-start grid-cols-1 md:grid-cols-3 bg-b-fi
+        div.relative h-full flex flex-col justify-between
+          div.flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-
+            p.!text-pretty font-neue text-r-h4-mobile-reg font-semibold md "Pre-optimized Model APIs"
+            p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Test new workloads, prototype products, or evaluate the latest AI models optimized to be the fastest in produc"
+            a[href=/products/model-apis/].block font-mono uppercase duration-[236ms] transition-all ![
+          div.flex flex-col gap-7
+            ul.relative flex flex-col w-full
+        div.relative
+          div.flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-
+            p.!text-pretty font-neue text-r-h4-mobile-reg font-semibold md "Run Training on Baseten"
+            p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Train your models with frontier RL using the Loops SDK and easily deploy them to production inference on the s"
+            a[href=/products/training/].block font-mono uppercase duration-[236ms] transition-all ![
+          div.relative w-full flex-grow flex items-center justify-center h
+        div.relative
+          div.flex flex-col flex-shrink-0 p-6 md:p-10 h-[260px] gap-3 -mt-
+            p.!text-pretty font-neue text-r-h4-mobile-reg font-semibold md "Baseten for Model Labs"
+            p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Distribute and monetize your model on Baseten infrastructure"
+            a[href=/products/baseten-for-model-labs/].block font-mono uppercase duration-[236ms] transition-all ![
+          div.relative w-full flex-grow flex items-center justify-center h
+════════ SECTION 4 ════════
+section.relative overflow-hidden
+  div.relative py-8 grid-layout md:pt-16 md:pb-14
+    h1.!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-se "The fastest inference takes more than GPUs."
+    p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Baseten delivers the infrastructure, tooling, and expertise needed to bring the most performant AI products to"
+  div.relative grid-layout
+    div.col-span-full
+      div.relative grid gap-6 my-6 md:grid-cols-2 overflow-x-clip
+        div.relative
+          div.relative group p-px h-full platform-features-card
+        div.relative
+          div.relative group p-px h-full platform-features-card
+        div.relative
+          div.relative group p-px h-full platform-features-card
+        div.relative
+          div.relative group p-px h-full platform-features-card
+        div.absolute inset-0 w-[calc(50%-12px)] pointer-events-none hidd
+        div.absolute left-[calc(50%+12px)] inset-0 w-[calc(50%-12px)] po
+════════ SECTION 5 ════════
+section.relative pb-12 overflow-hidden
+  div.container w-full max-w-[1296px] px-4 relative
+    div.absolute inset-0 pointer-events-none px-4
+      div.relative w-full h-full
+    div.relative flex flex-col gap-4 px-6 py-12 col-span-full
+      div.flex flex-col lg:flex-row lg:justify-between lg:items-start
+        h2.font-neue text-r-h1-mobile-semi md:text-r-h1-semi max-w-3xl  "Scale fast — in our cloud or yours."
+        a[href=/platform/cloud-native-infrastructure/].font-mono uppercase duration-[236ms] transition-all ![transi
+          span.justify-center items-center relative overflow-hidden flex ga
+            span.absolute inset-0 bg-b-bgreen-500 block
+            span.relative z-10 "Learn more"
+            span.relative z-10
+      p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Rapidly scale workloads across any cloud provider with global capacity. We offer single-tenant and self-hosted"
+      a[href=/platform/cloud-native-infrastructure/].font-mono uppercase duration-[236ms] transition-all ![transi
+        span.justify-center items-center relative overflow-hidden flex ga
+          span.absolute inset-0 bg-b-bgreen-500 block
+          span.relative z-10 "Learn more"
+          span.relative z-10
+            svg.[object SVGAnimatedString]
+  div.flex flex-col gap-6
+    div.flex flex-col gap-6
+      div.relative
+        div.relative grid-layout min-h-[140px] lg:h-[464px] px-4
+          div.relative h-full max-w-full overflow-hidden col-span-full max
+    div.relative
+      div.container w-full max-w-[1296px] px-4
+        div.relative flex flex-col lg:flex-row gap-x-6
+          div.flex relative transition-all duration-300 lg:w-[var(--max-wi
+          div.flex relative transition-all duration-300 lg:w-[var(--max-wi
+════════ SECTION 6 ════════
+section.bg-b-fills-100 h-[80px] lg:h-[165px] relative -mt-[1px] opac
+  div.h-full
+    div.relative grid gap-0
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+    div.relative grid gap-0
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+      div.relative h-full overflow-hidden
+════════ SECTION 7 ════════
+section.overflow-hidden bg-b-fills-200
+  div.container w-full max-w-[1296px] px-4 relative
+    div.z-20 flex flex-col items-center gap-[14px] py-10 text-center
+      h2.!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-se "Engineered for the most demanding Gen AI apps"
+        br
+      p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Custom performance optimizations tailored for Gen AI applications are baked into the Baseten Inference Stack."
+  div.relative col-span-full
+    div.container w-full max-w-[1296px] px-4
+      div.grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+        div
+          div.flex justify-center p-6 gap-4 h-full flex-col transition-all
+  div.container w-full max-w-[1296px] px-4
+    div.mt-6 col-span-full
+      div.relative flex flex-col gap-4 p-6 min-h-[162px]
+        div.flex justify-between gap-6
+          div.flex flex-col gap-4
+            p.!text-pretty font-neue text-r-h4-mobile-reg font-semibold md "Dedicated inference for custom models"
+            p.[&_b]:md:font-semibold [&_strong]:md:font-semibold font-neue "Deploy any custom or proprietary model and get out-of-the-box model performance optimizations and massive hori"
+          a[href=https://docs.baseten.co/development/model/build-your-first-model].block font-mono uppercase duration-[236ms] transition-all ![
+            span.justify-center items-center relative overflow-hidden flex ga
+════════ SECTION 8 ════════
+section.relative overflow-hidden
+  div.container w-full max-w-[1296px] px-4 grid grid-cols-1 md:gri
+    div.relative z-20 flex flex-col items-start justify-center gap-4
+      h2.!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-se "What our customers are saying"
+      a[href=/customers/].block font-mono uppercase duration-[236ms] transition-all ![
+        span.justify-center items-center relative overflow-hidden flex ga
+          span.absolute inset-0 bg-b-fills-200 block
+          span.relative z-10 "See all"
+          span.relative z-10
+            svg.[object SVGAnimatedString]
+    div.relative w-full min-h-full max-md:hidden
+      a[href=/resources/customers/zed-industries-serves-2x-faster-code-completions-with-baseten/].relative h-full md:[&_blockquote]:h-full min-w-full [&_block
+        blockquote.h-full transition-all duration-75 flex flex-col gap-6 md:gap
+          div
+            img[src=/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1774367521-zed-logo-wordmark-pure-black-000-2-1.png&w=640&q=75][alt=Nathan Sobo logo].object-contain h-8 max-h-8 w-auto max-w-52
+          span.text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text- "I want the best possible experience for our users, but also for our company. Baseten has hands down provided b"
+          footer.flex flex-col lg:items-end lg:justify-between lg:flex-row
+    div.relative w-full min-h-full max-md:hidden
+      a[href=/resources/customers/wispr-flow/].relative h-full md:[&_blockquote]:h-full min-w-full [&_block
+        blockquote.h-full transition-all duration-75 flex flex-col gap-6 md:gap
+          div
+            img[src=/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1724272610-wispr.png&w=640&q=75][alt=Sahaj Garg logo].object-contain h-8 max-h-8 w-auto max-w-52
+          span.text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text- "With Baseten, we gained a lot of control over our entire inference pipeline and worked with Baseten's team to "
+          footer.flex flex-col lg:items-end lg:justify-between lg:flex-row
+    div.relative hidden lg:block
+      span.relative hidden w-full lg:block
+    div.relative w-full min-h-full max-md:hidden
+      div.relative h-full md:[&_blockquote]:h-full min-w-full [&_block
+        blockquote.h-full transition-all duration-75 flex flex-col gap-6 md:gap
+          div
+            img[src=/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1758761391-openevidence.png&w=640&q=75][alt=Jagath Jai Kumar logo].object-contain h-8 max-h-8 w-auto max-w-52
+          span.text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text- "With Baseten Embeddings Inference, we immediately saw 3x speed improvements. Doctors rely on speed when treati"
+          footer.flex flex-col lg:items-end lg:justify-between lg:flex-row
+    div.relative hidden lg:block
+      span.relative hidden w-full lg:block
+    div.relative w-full min-h-full max-md:hidden
+      div.relative h-full md:[&_blockquote]:h-full min-w-full [&_block
+        blockquote.h-full transition-all duration-75 flex flex-col gap-6 md:gap
+          div
+            img[src=/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1762205905-logo-v3-clickup-light-2.png&w=640&q=75][alt=Mahendan Karunakaran logo].object-contain h-8 max-h-8 w-auto max-w-52
+          span.text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text- "With the launch of Brain MAX we've discovered how addictive speech-to-text is - we use it every day and want i"
+          footer.flex flex-col lg:items-end lg:justify-between lg:flex-row
+    div.relative w-full min-h-full max-md:hidden
+      a[href=/resources/customers/writer/].relative h-full md:[&_blockquote]:h-full min-w-full [&_block
+        blockquote.h-full transition-all duration-75 flex flex-col gap-6 md:gap
+          div
+            img[src=/_next/image/?url=https%3A%2F%2Fwww.datocms-assets.com%2F104802%2F1758761686-logo-writer.png&w=640&q=75][alt=Waseem Alshikh logo].object-contain h-8 max-h-8 w-auto max-w-52
+          span.text-b-fills-800 group-hover:text-b-fills-800 md:[&_*]:text- "Inference for custom-built LLMs could be a major headache. Thanks to Baseten, we're getting cost-effective hig"
+          footer.flex flex-col lg:items-end lg:justify-between lg:flex-row
+  div.relative overflow-x-clip z-10 bg-b-fills-100 md:hidden
+    div.container w-full max-w-[1296px] px-4
+      div.relative grid grid-cols-12
+        div.relative col-span-full lg:col-span-10 lg:col-start-2 overflo
+          div.relative col-span-12 md:col-span-10 md:col-start-2 overflow-
+    div.relative
+      div.container w-full max-w-[1296px] px-4 relative
+        div.w-full relative flex flex-row items-center justify-between p
+          button.block font-mono uppercase duration-[236ms] transition-all ![
+          div.relative flex items-center justify-center gap-2 px-2
+            button.size-2.5 rounded-full transition-all bg-b-bgreen-500 ring-1 
+            button.size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-
+            button.size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-
+            button.size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-
+            button.size-2.5 rounded-full transition-all bg-b-grey-200 hover:bg-
+          button.block font-mono uppercase duration-[236ms] transition-all ![
+════════ SECTION 9 ════════
+section.relative overflow-hidden pt-[1px]
+  section.bg-b-fills-100 relative -mt-[1px] opacity-0 h-[96px] md:h-[9
+    div.h-full
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+  div.container w-full max-w-[1296px] px-4 relative py-8 md:pb-[70
+    div.relative gap-4 lg:gap-8 flex flex-col w-full items-center px
+      h2.!text-pretty font-neue text-r-h1-mobile-semi md:text-r-h1-se "Explore Baseten today"
+      div.flex flex-col flex-wrap w-full md:w-auto max-w-full items-ce
+        a[href=https://login.baseten.co/sign-up].block font-mono uppercase duration-[236ms] transition-all ![
+          span.justify-center items-center relative overflow-hidden flex ga
+            span.absolute inset-0 bg-b-bgreen-500 block
+            span.relative z-10 "Start deploying"
+            span.relative z-10
+        a[href=/talk-to-us/].block font-mono uppercase duration-[236ms] transition-all ![
+          span.justify-center items-center relative overflow-hidden flex ga
+            span.absolute inset-0 bg-b-fills-200 block
+            span.relative z-10 "Talk to an engineer"
+            span.relative z-10
+  section.bg-b-fills-100 relative -mt-[1px] opacity-0 h-[96px] md:h-[9
+    div.h-full
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+      div.relative grid gap-0
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden
+        div.relative h-full overflow-hidden

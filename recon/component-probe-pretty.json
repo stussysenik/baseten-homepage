@@ -1,0 +1,246 @@
+{
+ "colorBlock": {
+  "cls": "absolute color-block rv-block-3",
+  "w": 128,
+  "h": 32,
+  "bg": "rgb(25, 231, 110)",
+  "radius": "0px",
+  "pos": "absolute",
+  "transform": "matrix(0, 0, 0, 1, 0, 0)"
+ },
+ "beamColors": [
+  "rgb(255, 255, 255)",
+  "rgb(225, 234, 221)",
+  "rgb(245, 248, 244)",
+  "rgb(0, 184, 107)",
+  "rgb(25, 231, 110)",
+  "rgb(255, 169, 253)",
+  "rgb(240, 245, 238)"
+ ],
+ "beamClasses": [
+  "h-full",
+  "relative grid gap-0",
+  "absolute inset-0 pointer-events-none z-10",
+  "relative w-full h-full",
+  "relative h-full overflow-hidden",
+  "w-full h-full",
+  "w-full h-full animated-block"
+ ],
+ "marquee": {
+  "html": "<div class=\"container w-full max-w-[1296px] px-4 relative flex justify-center\"><div aria-hidden=\"true\" class=\"absolute inset-0 pointer-events-none px-4\"><div class=\"relative w-full h-full\"><div aria-hidden=\"true\" class=\"lines_grid-line__N9SvZ lines_grid-line--vertical__Wqros lines_grid-line--revealed__OAiDQ left-0\" style=\"--background: #fff; --color: #d9d9d9; --dash-size: 50%; --delay: 0.1s; --duration: 2s; --fade-stop: 100%; --height: 1px; --offset: 0px; --left-offset: 0px; --right-offset: 0px; --top-offset: -1px; --bottom-offset: -1px; --width: 8px; opacity: 0;\"></div><div aria-hidden=\"true\"",
+  "imgs": [
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNzUiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 36
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1740008335-664287c9ef936d8ce43517f8_abridge-logo-wordmark-black.webp?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 18
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNTUiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 64
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1791908902-canva-black-logo.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 26
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMTAiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 47
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1764774959-lockup_horizontal_2d_light.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 26
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTYiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 51
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1791587020-dd_logo_h_rgb-1.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 32
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMzEiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 43
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1771296098-decagon-1.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 29
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjYiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 60
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1781031097-harvey_logo_ink.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 25
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzgiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 56
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1782769046-hubspot-logo.png?auto=compress%2Cformat&dpr=2&h=50",
+    "w": 199,
+    "h": 25
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyOTMiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 34
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1773074525-lovable-dark-png-1.png?auto=compress%2Cformat&dpr=3&h=50",
+    "w": 199,
+    "h": 21
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDMiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 69
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1764600859-notion_logo_1.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 36
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNzgiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 36
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1758761391-openevidence.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 28
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMTQiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 32
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1778703880-parallel.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 24
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzUiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 57
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1790809387-ramp-logo-black.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 27
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNDciIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 29
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1790972421-lockup_light_monochrome-3x.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 24
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTEiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 40
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1790196993-vercel-logotype-light.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 22
+   },
+   {
+    "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODIiIGhlaWdodD0iNTAiPjwvc3ZnPg==",
+    "w": 199,
+    "h": 55
+   },
+   {
+    "src": "https://www.datocms-assets.com/104802/1790196521-wayfair-1.png?auto=compress%2Cformat&dpr=4&h=50",
+    "w": 199,
+    "h": 38
+   }
+  ]
+ },
+ "ctaHTML": "<a id=\"ce_SignUp_navMain\" class=\"block font-mono uppercase duration-[236ms] transition-all ![transition-timing-function:cubic-bezier(0.5,0.2,0.4,1)] cursor-pointer [transition-timing-function]:cubic-bezier(0.5,0.2,0.4,1) bg-b-fills-800 text-b-fills-100 outline outline-1 outline-b-fills-800 hover:outline-b-bgreen-500 w-max hover:text-b-fills-800 group/btn\" href=\"https://login.baseten.co/sign-up\"><span class=\"justify-center items-center relative overflow-hidden flex gap-2 px-2 py-1 md:py-2 md:px-4 md:min-h-9 text-xs leading-[18px] md:text-r-label-m w-max\"><span class=\"absolute inset-0 bg-b-bgreen-500 block\" style=\"transform:translateY(100%);will-change:transform\"></span><span class=\"relative z-10\">Get started</span></span></a>",
+ "lotties": [
+  {
+   "sec": 0,
+   "w": 1000,
+   "h": 1000,
+   "parentCls": "[&_*]:will-change-transform h-full w-full"
+  },
+  {
+   "sec": 3,
+   "w": 1000,
+   "h": 1000,
+   "parentCls": "[&_*]:will-change-transform flex items-center justify-center w-full h-full md:scale-[1.2]"
+  },
+  {
+   "sec": 3,
+   "w": 636,
+   "h": 422,
+   "parentCls": "[&_*]:will-change-transform flex items-center justify-center w-full h-full p-3 pt-0 -trans"
+  },
+  {
+   "sec": 3,
+   "w": 534,
+   "h": 524,
+   "parentCls": "[&_*]:will-change-transform flex items-center justify-center w-full h-full p-6 scale-[0.8]"
+  },
+  {
+   "sec": 4,
+   "w": 636,
+   "h": 400,
+   "parentCls": "[&_*]:will-change-transform h-full w-full"
+  },
+  {
+   "sec": 4,
+   "w": 636,
+   "h": 402,
+   "parentCls": "[&_*]:will-change-transform w-full h-full p-3 pt-0 flex items-center justify-center"
+  },
+  {
+   "sec": 4,
+   "w": 1000,
+   "h": 1000,
+   "parentCls": "[&_*]:will-change-transform w-full h-full p-3 pt-0 flex items-center justify-center"
+  },
+  {
+   "sec": 4,
+   "w": 636,
+   "h": 378,
+   "parentCls": "[&_*]:will-change-transform h-full w-full"
+  },
+  {
+   "sec": 5,
+   "w": 1296,
+   "h": 464,
+   "parentCls": "[&_*]:will-change-transform flex-shrink-0 w-full h-full"
+  }
+ ],
+ "featureCardHTML": "<div class=\"relative group p-px h-full platform-features-card\"><div class=\"relative flex flex-col h-full transition-colors opacity-100 bg-b-fills-100 hover:bg-b-fills-200 border-1\"><div aria-hidden=\"true\" class=\"absolute inset-0 pointer-events-none z-10\"></div><div class=\"flex flex-col items-start justify-between flex-shrink-0 gap-5 p-6 md:flex-row\"><div class=\"flex flex-col flex-1 gap-3 -mt-1\"><p class=\"!text-pretty font-neue text-r-h4-mobile-reg font-semibold md:text-r-h4-semi md:!leading-tight\">Bleeding-edge performance research</p><p class=\"[&amp;_b]:md:font-semibold [&amp;_strong]:md:font-semibold font-neue !text-r-ps-reg text-b-fills-800 group-hover:text-b-fills-800\">Run cutting-edge performance research with custom kernels, the latest decoding techniques, and advanced caching baked into the Baseten Inference Stack.</p></div><a class=\"block font-mono uppercase duration-[236ms] tran",
+ "accordionVars": {
+  "style": "--max-width:50%",
+  "cls": "flex relative transition-all duration-300 lg:w-[var(--max-width)] flex-1 bg-b-fills-200"
+ }
+}

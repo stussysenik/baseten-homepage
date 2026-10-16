@@ -1,0 +1,1373 @@
+{
+  "capture_path": "/Users/s3nik/Desktop/baseten-homepage/recon/inspect-with-sources.json",
+  "capture_sha256": "b084f49aba2a208aa4744e63f357b2535430df712faf62246610c19c838f9d59",
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_246a1d4973230a9d934c27b735405d761e1bc99bb5742923c753d720b3e54d1a",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "accessibility",
+      "console_text",
+      "dom",
+      "frames",
+      "json_body_shapes",
+      "metadata",
+      "resources",
+      "scripts",
+      "storage_keys",
+      "websocket_shapes",
+      "workers"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [],
+    "excluded": [
+      {
+        "section": "accessibility",
+        "reason": "not_approved",
+        "count": 956
+      },
+      {
+        "section": "console_text",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "dom",
+        "reason": "unsupported_url",
+        "count": 1
+      },
+      {
+        "section": "frames",
+        "reason": "unsupported_url",
+        "count": 1
+      },
+      {
+        "section": "json_body_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 74
+      },
+      {
+        "section": "metadata",
+        "reason": "unsupported_url",
+        "count": 28
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 33
+      },
+      {
+        "section": "resources",
+        "reason": "unsupported_url",
+        "count": 21
+      },
+      {
+        "section": "scripts",
+        "reason": "disallowed_origin",
+        "count": 19
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 5
+      },
+      {
+        "section": "scripts",
+        "reason": "unsupported_url",
+        "count": 1
+      },
+      {
+        "section": "storage_keys",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "websocket_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "workers",
+        "reason": "unattributed_origin",
+        "count": 2
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "/Users/s3nik/Desktop/baseten-homepage/recon/web-scripts",
+  "analysis_input": {
+    "input_path": "/Users/s3nik/Desktop/baseten-homepage/recon/web-scripts/files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_04bce56fc629cd5a5d7566fc7d380d5c80733c50d62a5632474b7d1762162458",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/39811124.82f6f066b0f2ecfa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/39811124.82f6f066b0f2ecfa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f32f104be28247725ff1d5964532e0af35c847d3d7f111f6422cfb6eda205327",
+        "bytes": 305692,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_05e9be8fff2605dfdbaa56476404e41ee0027f59eefefba7a75f8637ab5b8dcf",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/0b0944fb-950696fa48a39940.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/0b0944fb-950696fa48a39940.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "48e25ecf7bff87ee03e68146a9501260fbfeb022f0c262383981daeebac47760",
+        "bytes": 51344,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0b0f42e40877547786e9359875953fcd5ecd5c6eb978218dd4dcef101e22ab2f",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/7661-f67c3f5d08b0aa7f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/7661-f67c3f5d08b0aa7f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0006e6f7236949b857f91d4d8665c9684a19a982922980adfcc80a9e315fba71",
+        "bytes": 154535,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0c9fd2a256fb7eea82ec873f1aa8a3c14a482d3940c1d455ffc7c1dc25ef390c",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/3461-23c0214c4a87512b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/3461-23c0214c4a87512b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f64419c1a45df57412236ddc9553f276ddfe27f886c14cd025674fc1f8c73796",
+        "bytes": 68759,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_102f088143471cdcf564857e0081f0e1da0e290ad9e7be0aa25768273f30d3df",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/de2c4575.d9c474eb83f415e5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/de2c4575.d9c474eb83f415e5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4540e2e3531b470001009eed9568e4f3ad4a17f2df8e297f8cb84dc90c4a321f",
+        "bytes": 109726,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_10e83970d10dd513a45178449fd09c7e69984643d86930a5ad5d95d3b25f77d5",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/3c437706-a9ea41ddbd17f8df.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/3c437706-a9ea41ddbd17f8df.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2aaacbcb4c027eb499a10c9a207451ddbce8493035429e3ef278d3f630bc311c",
+        "bytes": 173024,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1f797683a8db2e958a49ad1ad38f0db50ceb089167f40928d87f4ba7923cba20",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/pricing/page-6d6858fb9a1ea784.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-7-6e0b0f5bb9a3654a0b96262c66d3f6493184615ed09eb5a22d277982dd96fcf5.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "ff63ab85b6143188a62cd9b20189720439aa75e8f0f9fee09fe93a4bf6bd0cbf",
+        "bytes": 76036,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_21fa78114a8669d4869a490777f8a2e328025dd1fc6a82e902364594c5066d57",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/5831.32241064053c7387.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/5831.32241064053c7387.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "30dc17be5c1fe3fab4cddceb71e1900c32ca80fd0f1df92ca896e86f331a19cb",
+        "bytes": 115852,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2464e5a51c256e24cf98dd7c9d160a7b9131c99d5552a7b06518e35fb61a0a29",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/2963-5f59f9fb91de1519.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/2963-5f59f9fb91de1519.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cf89a55ea8c875368c0d2566dfc4e2ebdac6a8f9cd0309904e1437a871c43d7f",
+        "bytes": 8875,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_27ae57d321e420ea07263e19a28047d3b95cc8d9e1c2085c07e2fbcd9726f175",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/7-397893be09413f2d.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/7-397893be09413f2d.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "21fab2633823e299b7e32967b43b299cebb86a5e004cde00acca1254257a5a96",
+        "bytes": 60500,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_28a7c73c5dc5d5355ac92974631d6455e280a04b6b482b348263e98794c67fe8",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/133-81a575bf03b2a95a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/133-81a575bf03b2a95a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a756244f8ea873150746610249e4b1762117acedcb5ef8e4102ca6a02d380e83",
+        "bytes": 8563,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_29fe592624341e866a59c530c32263a2daafa76a2230fc7255ab7d279607c5fc",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/1949.9d41b0b553c6e0be.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/1949.9d41b0b553c6e0be.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4afc20fd94ecbe02b4a4555a6b27b103638db241ddca56bc7a0e88efb51985bd",
+        "bytes": 7436,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2ad8432c53da30ab04f052becf7905a119b23a1825ecdc02b8f7c1f652a3ef37",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/layout-631f71780294110b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/app/layout-631f71780294110b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "088f765d6bd4063f776c3b3ab7de48b700307be6b3e0c8001326aec915b5bbfc",
+        "bytes": 13664,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_340ce0d518a37789f5627ef3f2a71b4f150be2b6cd7699668434f29996812062",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/2360-55783e85aff7b793.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/2360-55783e85aff7b793.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4211ece6d646a66341d996816a547a9a6642ce9d5eb40bc5c7cef80f41ec031f",
+        "bytes": 26344,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_35dda1eef85bef89d9fd9f2b439b6687bc1b9718cf496434e51aff28ee7b8860",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://www.baseten.co/ingest/static/posthog-recorder.js.map"
+      },
+      "url": "https://www.baseten.co/ingest/static/posthog-recorder.js?v=1.301.1",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-15-36cb2c7622887e8c93fde8e672cc3cc8b1b61dc874ef914b8afba72918325a33.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "801d0fb2fc315b65a6b1464a08385e82888e0715cf99a1e1a7bbd4e0b6230c84",
+        "bytes": 215335,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_395ae639ee75e7be3e04d9191a52f06773c1404fdbbfb85dfbd416c961428c40",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/3211.6fd44cb1701ddf5f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/3211.6fd44cb1701ddf5f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ade51c729542127652ccba2c189d771dcb2c7ab2ef332c0e8c851411fc9fca59",
+        "bytes": 7953,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3ad1267b3f2252cb4c94cdca9f4c435333585d5d63cc63c1c35d81bb598f9225",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/resources/customers/(collection)/page-f1e2c48ec9d32af4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-17-f025cd566bcbef53dcaad57f6194c5bccbbe9688aa66945094c1cc7eef2a6863.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "6e86c6d5ce575bd1e32bf0ee05ca438dcf8fa6b918a2e5f927f7e621b2020832",
+        "bytes": 85034,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3e428ace7cd58a4e698e4e3a03060ef7df264c752108b8ab86da16e3ed51c0ee",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/b9cd5459-57e6be943ce808f6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/b9cd5459-57e6be943ce808f6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "919073d74beb07e0e99b6c47c49601eed99e931c63e9554c6067a8257f51c673",
+        "bytes": 161265,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3f2a2e59526eeb85932f68a17c4f16d30c584a90e34a122f07bf8d02cc7ac162",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/9022-5915a66c73c3b413.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/9022-5915a66c73c3b413.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c2e402902ccd635621bf62754ca5b6f541fa05873dfdc4c159c325e1d2b34ce8",
+        "bytes": 68501,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_405160b24859cc86c67ba4833514e418d5ae53868c9ed8c6075e567ac9d079d4",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/8388.94c5dd0c46b56b14.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/8388.94c5dd0c46b56b14.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fa0141dd94d22d1a00360d08fdab496cfd0bd8db9cc17c6e14bb9d615eeb0115",
+        "bytes": 8381,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4423f13bb6ce02b03b5afa4f1487923c2166755d49bb922f13ab450cd34c26de",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/7890-43507a117a5b5a02.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/7890-43507a117a5b5a02.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c8b0ed8395778d3c92a44865de3369e8069f960feb57b456a0cee4e218966fe4",
+        "bytes": 2298242,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4fa095727944e251ff761277bb80d92ed25432edd131f8a1287d80bb5b93c3e9",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/533550d7-bae9005463256b80.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/533550d7-bae9005463256b80.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f953e6da934c41c9a6f3ddbc782013efa22cf03b516cc578b3336b437a642c58",
+        "bytes": 317,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_580e036b86650e7d4e5642ff59ec4856842233cbb522a36411b55ed388103db3",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/ed0497c6-f2fbae40e8872e04.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/ed0497c6-f2fbae40e8872e04.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c77b4be9caf6cc736827f3fe923592a3337fc6df6384966a01ca42cee84af7c6",
+        "bytes": 628,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_59b395f335cb873f74c07132cb1f19d7cf05b484945a09a094cc56d12f81dd25",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/1403-2ca6443079c7e324.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/1403-2ca6443079c7e324.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7a47ed5f3deadf2c1b19508fa4bd06b367cea3994ecfad7a86fdf6cdc0b3bdd4",
+        "bytes": 26681,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5b6789ccb2a9500c8b2ae39c55eb00cc5da512c6deef3e18e3459dce884ebec3",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/page-bb89bb06082cf800.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-25-7fa22df5d51323a5556f1b3dc9c08c644b8bfc37cb9498e161c43678ad31b622.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "bbecbcd0304af76adf102b75b78dceec1a4492027065405bec6f65ab47c6ca05",
+        "bytes": 93143,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6363f779377566aea9c35989f863fa2c682c350414834a0fcb92e14dbfca4abe",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/5104-42cb4c5080cbef45.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/5104-42cb4c5080cbef45.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b367ac0779f19a15e484c0847d1598bfe86adf147dea14197d28d3cfba9126ec",
+        "bytes": 68247,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_678bc842f2c4059a93b49aa9008ce45e8322e241e3a2a2544d85f449026fe3f2",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/300-38ebc0513610c065.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/300-38ebc0513610c065.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f4a053164c6c0e4c6d29f92636dfbf68af3a4691e9358ef320e2039f498c09b3",
+        "bytes": 54857,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_68f7be764bc4e28ae9dd5e668d3b95bf46eb4ca35ab2631ec0ca113d858dd09f",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/310a133d-3ef9f472d3362844.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/310a133d-3ef9f472d3362844.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "da0310a82a0b7ef27ab18ca03bc91e3044033a88088659b2bb762c50fc0bd560",
+        "bytes": 113027,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_71568e4301eeb75fe86f09c7a9eb9cf233a968006c51ffb904787066c39e4750",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/6890-dba801e23a10acf1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/6890-dba801e23a10acf1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "141ff1f7407950974b4eb71207da9ea256d643d26ceeabf7296db13a85e340c3",
+        "bytes": 13633,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_77963d1dba2973dc05b32d2a6b1265eb12c20fac4949f4e8c3373a9527ef3736",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/1766-5f97b9b564630ee5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/1766-5f97b9b564630ee5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c83d8af17d27d0d79f14a133a5a33ca0e391ea5c64a1bcc77e55df8ef5f5f369",
+        "bytes": 179876,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7b31879a11f1edb88627bf7b9730c57b226086a171eb25521a687ad448879ccf",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/b481dfb5.2690131fe892d6f3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/b481dfb5.2690131fe892d6f3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "aef66f244408012ec372228e86b0bc7d5fa644d8ee79953d96096430b8914392",
+        "bytes": 349244,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7eb741db01e369f31d25276fed5079dd71adecc7fac04817ae7a4dd4c13c469c",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/3705-63353617a93c41c2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/3705-63353617a93c41c2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d47672b319a3aaef2c977ece657fbbb20a26dc107b2e5086c4b6d958b55426e2",
+        "bytes": 6847,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_81b1bb51978464ab02bcf54d991511ceb9cfb4ca8150141e1440bb61ba695524",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_vercel/speed-insights/script.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_vercel/speed-insights/script.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c703720710415599d2f0b3f31fbfda63e34d6d19e730bada78b9b92197564f5b",
+        "bytes": 12567,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_880acdceffd6b4b1129d6b8dd81310b8be7c1269b307ae01487e23f2f3a4eeb7",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/global-error-970876ec0010f288.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/app/global-error-970876ec0010f288.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "843fb0999c11cfd78d66e8fb2da6444ba8ef4b820735f0f96881904744622852",
+        "bytes": 9664,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_8b8ce0115155664c88989748630b0b049f4e5768dd727ec45c27d4835bf6fb45",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/8562-04944f988375b3c0.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/8562-04944f988375b3c0.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fbae5ce73f4d4714b5adc516dd0328955387af4e5689ff290383eddc97b2d20e",
+        "bytes": 16788,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_8ca983894ad23e47365f4d16a73db5dcce7a48344970dd881bbb8b3aac117c7f",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/3466-36c2cc777f885ef1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/3466-36c2cc777f885ef1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d0fcb8fe2b36a9452cb5b47732d9fe14b8fe296c51e80e54c57747f11c0baf18",
+        "bytes": 33295,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_970e9994e0b81389a8c065f7fad8838167258769a059283885a072f6819740d5",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/webpack-51bf57824314528a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/webpack-51bf57824314528a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "70068e18c0cd5651b06b06bd69047ba19d69a6cf24f4f6c52d7cde09d0eefb5d",
+        "bytes": 5155,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9b2ef31bd0a6e1d8ae89209c370303cda1f319e445299f21e0d43546aa163250",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/layout-56f4f70f4400963a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-38-8887a701eb15e9db882f7bba4e9a83b95e2d2b13cedfb0627d33a3a1414c0d88.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "70d87ead6b00d1d80282a973f3fa488afc91376294f389de04dc5e4c2e540c82",
+        "bytes": 196,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9ccfde13cb689b2c63f9c359b95fe0a48d19e2e612bfe112ec9d06158ce364a1",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/521-521235e8a94f1555.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/521-521235e8a94f1555.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "196a80766a4b2e7410a1e7a1f160344734d66f6dacc947925f2d0340b9778be9",
+        "bytes": 102076,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a4175aa9bd8dcf15d2ba3df57318750b196022a0e8395ecc9dd5eca47f25aefa",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/9458-dbf45a97d4483e79.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/9458-dbf45a97d4483e79.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "be63bf6501b8d462410182bf3260d34936df0cf2685290c38be78038ba8fb4f5",
+        "bytes": 107593,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b5f8c5829ff14af9c270fbdf80991232a224941cc1b655db05b93aa79dfeb8a6",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/8455-f80c2f7537e90735.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/8455-f80c2f7537e90735.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8375cecdedcc3b8424ea68985d31f75ec11217b7c67939c9271e37e149d9bc4e",
+        "bytes": 173961,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b7a71a79a7d0d446437b56c229883d4fbeb5c2794fc4678f19be6bfcdb47ce48",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/13067ef6-db7b637046b62d25.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/13067ef6-db7b637046b62d25.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6e10e49cc8d37ece487f152e7eb60bf30510e6e83f37d3a35fd78308ec87f013",
+        "bytes": 265093,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_be0fd0de60a775bdfeedf6cf78b4c64fe09abbc2dda484e720e20999f132f802",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": "https://www.baseten.co/ingest/static/surveys.js.map"
+      },
+      "url": "https://www.baseten.co/ingest/static/surveys.js?v=1.301.1",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-43-cb29ddf2a21be9e208fdad3c909bf0c45d5235d318f68e71d0a48343eef32b7d.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "daf2e5f40411a852751012da24e375cb46d349584b7c210f659a8528136a020d",
+        "bytes": 101658,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ca8584653b04f62e55299b15e6513f3472a11723a29bdc4a620e2b5b110ad249",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/library/(main)/layout-d1551a375c23d954.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-44-aa319d5e7a14e43582d8b9572003586bac68ab1e558038fe1ac30c6245947a8e.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "7c88e4c469e8321aa8369e20ac85f1ea78f50f5a599547c8b70a153dc40f4468",
+        "bytes": 91833,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_cedb34da610bf18367de11f041e4261b9efef3d183517cf6a7579a5d24eb41a2",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/5049.5bc5025fcc6ac920.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/5049.5bc5025fcc6ac920.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7263a01969a9ca9da4bfc8c9c8bb869e33564d149eaf27188881f4411e87f204",
+        "bytes": 8236,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_da61464332d154f714bcc46a61355599f170212f0cf3c61d683cd75e2538c011",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/error-f0b0146a59317e9e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/app/error-f0b0146a59317e9e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7c065c722cdc4eaae7adbfaad6e6d7cb19f93def371d3ef03af9e1bb884ab3c0",
+        "bytes": 9173,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_da885be6187a4a653bf545c406d4675b4eb8a2f0d360666bbc9e762a504bf6bd",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_vercel/insights/script.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_vercel/insights/script.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b1fa9fc8104da15958badc63bbebe46eeea4d9ce88e587d7732b2c4f4238d8af",
+        "bytes": 4550,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e67968e75c0d8a95a34f6524424721f789cf3458f92028914891c9bed5975c5f",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-48-db0b54975d2d1e50c191f5395669e4e7cc00ebabf7439267c293eb7d7d9fa3fe.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "4009527b06902e2fcd3c2ce78c0652caf43bda1783d1577198d0c3919782c607",
+        "bytes": 845,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e7303d9d6d665338b64e8b5b4182e386cae72f3629f4d846e3afac83e98f3660",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/8074-c7524acb1c076155.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/8074-c7524acb1c076155.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "89918d7f3dc71814f02821878da9e7cca05209fc8085dec1e9c55e33b02ba217",
+        "bytes": 16143,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e8917b2e1a0c54ebf91451d1b43d15e0b1412e854b05d3ff6327b3504f1dda12",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/app/(base)/library/(main)/(explore)/page-6e0c664794a1726b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-50-e0ed8aa1beec956454526ad145ca0451b7f405ed56bbba7d41872a993982e19a.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "2c291a045fdebdce3cb42d005a087b16a8a144ace881c1152c6ee3de0366aaee",
+        "bytes": 231,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f509d7165da21fc55a21c015f1212b820516c7f7e7b7318e107aa4d9a0127589",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/879bad74.10a23fdc720789f2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/879bad74.10a23fdc720789f2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4696edf01e3104d557eb2ddab9336721e7f5c417e9e5a1ff38216b4aa300797b",
+        "bytes": 378418,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f5ab60cbf55ab942d479141f6ecb4dc9a8b4e42b16f524a00c4af4efdcd3cc34",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/ingest/array/phc_L8m3QbJG1EAMwGvR32E6QNc6vh9ckHDGPm3wdrUO33A/config.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/ingest/array/phc_L8m3QbJG1EAMwGvR32E6QNc6vh9ckHDGPm3wdrUO33A/config.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b8273b998f912ec49394726ed56b1e8fcce592421c449d5a1803ce0a9e3cdfe6",
+        "bytes": 1193,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_fcc64aca681b31d7c43d8d6e6ec8d28226ce2adf2953ccecf107ba474dec06db",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/main-app-31f8397db6f51f20.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/main-app-31f8397db6f51f20.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b6c8a8f2e250ad7ae21a40dfc0d106686db99118d78ffb02d6880f850901d7db",
+        "bytes": 1330,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_fe297eaa54a6c46681b28a2ba20de88a8704d669b1ebf00cbdf4b8be65776161",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/9966-813c5d630c0fe020.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/9966-813c5d630c0fe020.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "deb852365cc8f72b56d2cc9e5602c99f435bd8dca9f478cea0aff339a4d8cdb7",
+        "bytes": 14063,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ff49831951492ab26c8c644512feef7338afa4a461c86c3fca784f34b6d48dec",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/591-19bcc0f34d0553f8.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/591-19bcc0f34d0553f8.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "05dc743e5f894121a9fe090da2afcfc84413c2687bb98b21e7380aa410919f95",
+        "bytes": 28392,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ffe5697f4a6642a49ba0bf38f60d2e8e22c13d4fc8ccf291e8575efdf9b0dd8f",
+        "frame_id": "C6FE6FC3097D0CFE4939995F13C6E1F8",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.baseten.co/_next/static/chunks/5153-380c257f986c76b7.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/d51387f77403ef2b29a13b567e84e391ba9f9a11ca31a1c41628544ef7266f50/_next/static/chunks/5153-380c257f986c76b7.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d98f5759e661711d3ca575bb0c38c467cf5d137fa3d83e58f3ec9c87af26d922",
+        "bytes": 102811,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery omitted the target attachment state; attached is reported as unknown.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}
